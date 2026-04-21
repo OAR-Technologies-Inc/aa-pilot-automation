@@ -2,6 +2,8 @@
 
 An OpenClaw skill for automating American Airlines pilot portal tasks.
 
+> **⚠️ Read [DISCLAIMER.md](./DISCLAIMER.md) before using this project.** Automation of AA's pilot portals may violate their terms of service, your employee agreement, or both. You are responsible for understanding what you've agreed to with your employer.
+
 ## What It Does
 
 - **Schedule Management** — Retrieve and parse HI1/HI2 schedules from CCI
@@ -49,17 +51,10 @@ After subscribing, reply to your confirmation email with your GitHub username an
 - Playwright (`npm install playwright`)
 - Your AA employee credentials
 
-## Portal URLs
-
-| Portal | URL | Purpose |
-|--------|-----|---------|
-| CCI | cci.aa.com | Crew Check-In, schedules |
-| PBS | pilotpbs.aa.com | Monthly bidding |
-| TTS | pilot-tts.aa.com | Trip trades |
-| DOTC | pilot-dotc.aa.com | Day-of open time |
-
 ## Documentation (Free)
 
+- [Disclaimer / ToS notice](DISCLAIMER.md) — read first
+- [Skill Overview](SKILL.md)
 - [Architecture Overview](docs/ARCHITECTURE.md)
 - [CCI Sitemap](docs/CCI_SITEMAP.md)
 - [HI Commands Reference](docs/HI_COMMANDS.md)
